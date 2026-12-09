@@ -1,0 +1,13 @@
+{
+	"block.craftwork.dismantling_table": "Разборочный стол",
+	"item.craftwork.hammer": "Молот",
+	"item.craftwork.pliers": "Клещи",
+	"item.craftwork.iron_scrap": "Железный лом",
+	"item.craftwork.metal_waste": "Металлические отходы",
+	"item.craftwork.gold_scrap": "Золотой лом",
+	"item.craftwork.gold_waste": "Золотые отходы",
+	"enchantment.craftwork.crushing": "Сокрушение",
+	"enchantment.craftwork.crushing.desc": "Усиливает следующий удар молота, если перед этим выдержать полное восстановление.",
+	"message.craftwork.cannot_dismantle": "Этот предмет нельзя разобрать этим инструментом",
+	"itemGroup.craftwork": "Craftwork"
+}
