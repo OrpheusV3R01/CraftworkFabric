@@ -4,7 +4,6 @@
 
 A Vanilla+ Fabric mod for **Minecraft 1.20.1** about giving unwanted items a second life: dismantle them into reusable materials, deal with the byproducts, and turn the scraps back into something useful.
 
-Craftwork is deliberately small in scope. Instead of sprawling half-finished tech trees, it focuses on one complete, polished crafting loop that fits the vanilla stylistic language.
 
 ## Features
 
